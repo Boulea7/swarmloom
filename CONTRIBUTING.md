@@ -15,7 +15,7 @@ corepack enable
 pnpm install
 ```
 
-常用命令：
+先用 `pnpm build` 构建工作区，尤其是 CLI 渲染页和扩展。修改文档站后运行 `pnpm docs:build`。该构建会忽略 `docs/i18n/`，因此修改 README 时请单独检查语言导航、图片和示例链接，并更新[翻译状态](docs/i18n/README.md)。
 
 | 命令                | 用途                   |
 | ------------------- | ---------------------- |

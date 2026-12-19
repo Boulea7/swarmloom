@@ -16,7 +16,7 @@
   <a href="../../CONTRIBUTING.en.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-5B5BF7?style=flat-square" /></a>
 </p>
 
-<p align="center"><a href="../../README.md">简体中文</a> · <a href="../../README.en.md">English</a> · <strong>繁體中文</strong> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a></p>
+<p align="center"><a href="../../README.md">简体中文</a> · <strong>繁體中文</strong> · <a href="../../README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a></p>
 
 <p align="center">
   <a href="https://boulea7.github.io/swarmloom/studio/"><strong>線上試用 Studio</strong></a> ·
@@ -175,13 +175,14 @@ pnpm build
 
 ### CLI
 
-在儲存庫根目錄執行以下指令，將檔案轉成影片：
+在儲存庫根目錄執行以下指令，將檔案轉成影片。
 
 ```bash
+node apps/cli/dist/cli.js doctor
 node apps/cli/dist/cli.js render examples/svg/emblem.svg -o emblem.mp4
 ```
 
-需要 Chrome 或 Chromium；匯出 MP4、WebM、GIF 和 WebP 還需要 FFmpeg 4+。執行 `node apps/cli/dist/cli.js doctor` 檢查環境。npm 套件發布後，即可直接使用 `npx swarmloom`（規劃中）。
+需要 Chrome 或 Chromium。匯出 MP4、WebM、GIF 和 WebP 還需要 FFmpeg 4+。npm 套件發布後，即可直接使用 `npx swarmloom`（規劃中）。開啟儲存庫根目錄的 `emblem.mp4`，確認游標會逐步拼出標誌。
 
 錄影常用選項：`--opening 1.5` 先顯示原內容，`--intro outline` 先描大輪廓，`--overlays minimal` 去掉尺寸角標和參考線，`--cue 8:live` 指定上線時刻，`--beat-sync all` 讓敲擊聲踩拍。全部選項見 [CLI 文件](https://boulea7.github.io/swarmloom/docs/en/cli.html)。
 

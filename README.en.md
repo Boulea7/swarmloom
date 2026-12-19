@@ -16,7 +16,7 @@
   <a href="./CONTRIBUTING.en.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-5B5BF7?style=flat-square" /></a>
 </p>
 
-<p align="center"><a href="./README.md">简体中文</a> · <strong>English</strong> · <a href="./docs/i18n/README.zh-TW.md">繁體中文</a> · <a href="./docs/i18n/README.ja.md">日本語</a> · <a href="./docs/i18n/README.ko.md">한국어</a> · <a href="./docs/i18n/README.es.md">Español</a> · <a href="./docs/i18n/README.fr.md">Français</a> · <a href="./docs/i18n/README.de.md">Deutsch</a></p>
+<p align="center"><a href="./README.md">简体中文</a> · <a href="./docs/i18n/README.zh-TW.md">繁體中文</a> · <strong>English</strong> · <a href="./docs/i18n/README.ja.md">日本語</a> · <a href="./docs/i18n/README.ru.md">Русский</a> · <a href="./docs/i18n/README.ko.md">한국어</a> · <a href="./docs/i18n/README.es.md">Español</a> · <a href="./docs/i18n/README.fr.md">Français</a> · <a href="./docs/i18n/README.de.md">Deutsch</a></p>
 
 <p align="center">
   <a href="https://boulea7.github.io/swarmloom/studio/"><strong>Try Studio online</strong></a> ·
@@ -175,13 +175,14 @@ pnpm build
 
 ### CLI
 
-From the repository root, turn a file into a video:
+From the repository root, turn a file into a video.
 
 ```bash
+node apps/cli/dist/cli.js doctor
 node apps/cli/dist/cli.js render examples/svg/emblem.svg -o emblem.mp4
 ```
 
-You need Chrome or Chromium; MP4, WebM, GIF and WebP also need FFmpeg 4+. Run `node apps/cli/dist/cli.js doctor` to check your setup. Once the npm package is out, `npx swarmloom` will work directly (planned).
+You need Chrome or Chromium. MP4, WebM, GIF and WebP also need FFmpeg 4+. Once the npm package is out, `npx swarmloom` will work directly (planned). Play `emblem.mp4` in the repository root and check that the cursors assemble the emblem.
 
 Useful options for recording videos: `--opening 1.5` shows the original content first, `--intro outline` draws the large outlines first, `--overlays minimal` hides size badges and guide lines, `--cue 8:live` sets when to go live, and `--beat-sync all` puts keystroke sounds on the beat. See the [CLI docs](https://boulea7.github.io/swarmloom/docs/en/cli.html) for all options.
 

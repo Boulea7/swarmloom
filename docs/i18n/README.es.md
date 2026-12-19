@@ -16,7 +16,7 @@
   <a href="../../CONTRIBUTING.en.md"><img alt="Se aceptan PR" src="https://img.shields.io/badge/PRs-welcome-5B5BF7?style=flat-square" /></a>
 </p>
 
-<p align="center"><a href="../../README.md">简体中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <strong>Español</strong> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a></p>
+<p align="center"><a href="../../README.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.ko.md">한국어</a> · <strong>Español</strong> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a></p>
 
 <p align="center">
   <a href="https://boulea7.github.io/swarmloom/studio/"><strong>Prueba Studio en línea</strong></a> ·
@@ -175,13 +175,14 @@ pnpm build
 
 ### CLI
 
-Desde la raíz del repositorio, convierte un archivo en video:
+Desde la raíz del repositorio, convierte un archivo en video.
 
 ```bash
+node apps/cli/dist/cli.js doctor
 node apps/cli/dist/cli.js render examples/svg/emblem.svg -o emblem.mp4
 ```
 
-Necesitas Chrome o Chromium; para MP4, WebM, GIF y WebP también necesitas FFmpeg 4 o superior. Ejecuta `node apps/cli/dist/cli.js doctor` para comprobar tu configuración. Cuando se publique el paquete de npm, `npx swarmloom` funcionará directamente (previsto).
+Necesitas Chrome o Chromium. Para MP4, WebM, GIF y WebP también necesitas FFmpeg 4 o superior. Cuando se publique el paquete de npm, `npx swarmloom` funcionará directamente (previsto). Reproduce `emblem.mp4` en la raíz del repositorio y comprueba que los cursores dibujan el emblema.
 
 Opciones útiles para grabar videos: `--opening 1.5` muestra primero el contenido original, `--intro outline` dibuja primero los contornos grandes, `--overlays minimal` oculta los indicadores de tamaño y las guías, `--cue 8:live` fija cuándo pasar a la página en vivo y `--beat-sync all` sincroniza los tecleos con el ritmo. Consulta todas las opciones en la [documentación de CLI](https://boulea7.github.io/swarmloom/docs/en/cli.html).
 

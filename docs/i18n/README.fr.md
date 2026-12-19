@@ -16,7 +16,7 @@
   <a href="../../CONTRIBUTING.en.md"><img alt="PR bienvenues" src="https://img.shields.io/badge/PRs-welcome-5B5BF7?style=flat-square" /></a>
 </p>
 
-<p align="center"><a href="../../README.md">简体中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <strong>Français</strong> · <a href="./README.de.md">Deutsch</a></p>
+<p align="center"><a href="../../README.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <strong>Français</strong> · <a href="./README.de.md">Deutsch</a></p>
 
 <p align="center">
   <a href="https://boulea7.github.io/swarmloom/studio/"><strong>Essayer Studio en ligne</strong></a> ·
@@ -175,13 +175,14 @@ pnpm build
 
 ### CLI
 
-Depuis la racine du dépôt, convertissez un fichier en vidéo :
+Depuis la racine du dépôt, convertissez un fichier en vidéo.
 
 ```bash
+node apps/cli/dist/cli.js doctor
 node apps/cli/dist/cli.js render examples/svg/emblem.svg -o emblem.mp4
 ```
 
-Chrome ou Chromium est requis ; l’export en MP4, WebM, GIF et WebP nécessite aussi FFmpeg 4 ou une version ultérieure. Exécutez `node apps/cli/dist/cli.js doctor` pour vérifier votre environnement. Une fois le paquet npm publié, `npx swarmloom` fonctionnera directement (prévu).
+Chrome ou Chromium est requis. L’export en MP4, WebM, GIF et WebP nécessite aussi FFmpeg 4 ou une version ultérieure. Une fois le paquet npm publié, `npx swarmloom` fonctionnera directement (prévu). À la racine du dépôt, ouvrez `emblem.mp4` et vérifiez que les curseurs dessinent l’emblème.
 
 Options utiles pour enregistrer des vidéos : `--opening 1.5` affiche d’abord le contenu d’origine, `--intro outline` trace d’abord les grands contours, `--overlays minimal` masque les indications de taille et les repères, `--cue 8:live` définit le moment de passage en direct et `--beat-sync all` aligne les sons de frappe sur le rythme. Toutes les options sont dans la [documentation CLI](https://boulea7.github.io/swarmloom/docs/en/cli.html).
 

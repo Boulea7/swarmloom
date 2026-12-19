@@ -16,7 +16,7 @@
   <a href="../../CONTRIBUTING.en.md"><img alt="PRs willkommen" src="https://img.shields.io/badge/PRs-welcome-5B5BF7?style=flat-square" /></a>
 </p>
 
-<p align="center"><a href="../../README.md">简体中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <strong>Deutsch</strong></p>
+<p align="center"><a href="../../README.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ru.md">Русский</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <strong>Deutsch</strong></p>
 
 <p align="center">
   <a href="https://boulea7.github.io/swarmloom/studio/"><strong>Studio online ausprobieren</strong></a> ·
@@ -175,13 +175,14 @@ pnpm build
 
 ### CLI
 
-Aus dem Stammverzeichnis des Repositorys heraus kannst du eine Datei in ein Video umwandeln:
+Aus dem Stammverzeichnis des Repositorys heraus kannst du eine Datei in ein Video umwandeln.
 
 ```bash
+node apps/cli/dist/cli.js doctor
 node apps/cli/dist/cli.js render examples/svg/emblem.svg -o emblem.mp4
 ```
 
-Du benötigst Chrome oder Chromium; für MP4, WebM, GIF und WebP außerdem FFmpeg 4+. Prüfe deine Einrichtung mit `node apps/cli/dist/cli.js doctor`. Sobald das npm-Paket veröffentlicht ist, funktioniert `npx swarmloom` direkt (geplant).
+Du benötigst Chrome oder Chromium. Für MP4, WebM, GIF und WebP außerdem FFmpeg 4+. Sobald das npm-Paket veröffentlicht ist, funktioniert `npx swarmloom` direkt (geplant). Spiele `emblem.mp4` im Stammverzeichnis des Repositorys ab und prüfe, ob die Mauszeiger das Emblem zeichnen.
 
 Nützliche Optionen für Videoaufnahmen: `--opening 1.5` zeigt zuerst den Originalinhalt, `--intro outline` zeichnet zuerst die großen Konturen, `--overlays minimal` blendet Größenangaben und Hilfslinien aus, `--cue 8:live` legt den Zeitpunkt des Live-Wechsels fest und `--beat-sync all` bringt Tastengeräusche auf den Beat. Alle Optionen stehen in der [CLI-Dokumentation](https://boulea7.github.io/swarmloom/docs/en/cli.html).
 

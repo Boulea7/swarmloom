@@ -15,7 +15,7 @@ corepack enable
 pnpm install
 ```
 
-Common commands:
+Run `pnpm build` to build the workspace, including the CLI render page and extensions. For documentation site changes, run `pnpm docs:build`. This build excludes `docs/i18n/`. For README changes, check the language switcher, images and example links separately and update the [translation status](docs/i18n/README.md).
 
 | Command             | Purpose                             |
 | ------------------- | ----------------------------------- |

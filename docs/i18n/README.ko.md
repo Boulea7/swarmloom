@@ -16,7 +16,7 @@
   <a href="../../CONTRIBUTING.en.md"><img alt="PR 환영" src="https://img.shields.io/badge/PRs-welcome-5B5BF7?style=flat-square" /></a>
 </p>
 
-<p align="center"><a href="../../README.md">简体中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="./README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a></p>
+<p align="center"><a href="../../README.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.ru.md">Русский</a> · <strong>한국어</strong> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a></p>
 
 <p align="center">
   <a href="https://boulea7.github.io/swarmloom/studio/"><strong>온라인 Studio 체험</strong></a> ·
@@ -178,10 +178,11 @@ pnpm build
 저장소 루트에서 다음 명령으로 파일을 영상으로 변환할 수 있습니다.
 
 ```bash
+node apps/cli/dist/cli.js doctor
 node apps/cli/dist/cli.js render examples/svg/emblem.svg -o emblem.mp4
 ```
 
-Chrome 또는 Chromium이 필요하며, MP4, WebM, GIF, WebP를 내보낼 때는 FFmpeg 4 이상도 필요합니다. `node apps/cli/dist/cli.js doctor`를 실행해 설정을 확인하세요. npm 패키지가 공개되면 `npx swarmloom`을 바로 사용할 수 있게 될 예정입니다.
+Chrome 또는 Chromium이 필요하며, MP4, WebM, GIF, WebP를 내보낼 때는 FFmpeg 4 이상도 필요합니다. npm 패키지가 공개되면 `npx swarmloom`을 바로 사용할 수 있게 될 예정입니다. 저장소 루트에서 `emblem.mp4`를 재생해 커서가 로고를 그리는지 확인하세요.
 
 영상 녹화에 유용한 옵션: `--opening 1.5`는 원본 내용을 먼저 보여 주고, `--intro outline`은 큰 윤곽부터 그리며, `--overlays minimal`은 크기 표시와 안내선을 숨기고, `--cue 8:live`는 라이브 전환 시점을 지정하며, `--beat-sync all`은 키 입력음을 박자에 맞춥니다. 모든 옵션은 [CLI 문서](https://boulea7.github.io/swarmloom/docs/en/cli.html)에서 확인하세요.
 

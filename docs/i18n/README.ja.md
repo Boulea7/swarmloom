@@ -16,7 +16,7 @@
   <a href="../../CONTRIBUTING.en.md"><img alt="PR 歓迎" src="https://img.shields.io/badge/PRs-welcome-5B5BF7?style=flat-square" /></a>
 </p>
 
-<p align="center"><a href="../../README.md">简体中文</a> · <a href="../../README.en.md">English</a> · <a href="./README.zh-TW.md">繁體中文</a> · <strong>日本語</strong> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a></p>
+<p align="center"><a href="../../README.md">简体中文</a> · <a href="./README.zh-TW.md">繁體中文</a> · <a href="../../README.en.md">English</a> · <strong>日本語</strong> · <a href="./README.ru.md">Русский</a> · <a href="./README.ko.md">한국어</a> · <a href="./README.es.md">Español</a> · <a href="./README.fr.md">Français</a> · <a href="./README.de.md">Deutsch</a></p>
 
 <p align="center">
   <a href="https://boulea7.github.io/swarmloom/studio/"><strong>Studio をオンラインで試す</strong></a> ·
@@ -175,13 +175,14 @@ pnpm build
 
 ### CLI
 
-リポジトリのルートで、ファイルを動画に変換します：
+リポジトリのルートで、ファイルを動画に変換します。
 
 ```bash
+node apps/cli/dist/cli.js doctor
 node apps/cli/dist/cli.js render examples/svg/emblem.svg -o emblem.mp4
 ```
 
-Chrome または Chromium が必要です。MP4、WebM、GIF、WebP の書き出しには FFmpeg 4 以降も必要です。`node apps/cli/dist/cli.js doctor` を実行して環境を確認できます。npm パッケージ公開後は、`npx swarmloom` を直接実行できるようになる予定です。
+Chrome または Chromium が必要です。MP4、WebM、GIF、WebP の書き出しには FFmpeg 4 以降も必要です。npm パッケージ公開後は、`npx swarmloom` を直接実行できるようになる予定です。リポジトリ直下の `emblem.mp4` を再生し、カーソルがロゴを描いていく様子を確認します。
 
 録画に便利なオプション：`--opening 1.5` は元の内容を先に表示し、`--intro outline` は大きな輪郭から描き、`--overlays minimal` はサイズバッジとガイド線を消し、`--cue 8:live` はライブへの切り替え時刻を指定し、`--beat-sync all` は打鍵音を拍に合わせます。すべてのオプションは [CLI ドキュメント](https://boulea7.github.io/swarmloom/docs/en/cli.html)を参照してください。
 

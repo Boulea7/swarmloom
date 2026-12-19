@@ -16,7 +16,7 @@
   <a href="./CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-5B5BF7?style=flat-square" /></a>
 </p>
 
-<p align="center"><strong>简体中文</strong> · <a href="./README.en.md">English</a> · <a href="./docs/i18n/README.zh-TW.md">繁體中文</a> · <a href="./docs/i18n/README.ja.md">日本語</a> · <a href="./docs/i18n/README.ko.md">한국어</a> · <a href="./docs/i18n/README.es.md">Español</a> · <a href="./docs/i18n/README.fr.md">Français</a> · <a href="./docs/i18n/README.de.md">Deutsch</a></p>
+<p align="center"><strong>简体中文</strong> · <a href="./docs/i18n/README.zh-TW.md">繁體中文</a> · <a href="./README.en.md">English</a> · <a href="./docs/i18n/README.ja.md">日本語</a> · <a href="./docs/i18n/README.ru.md">Русский</a> · <a href="./docs/i18n/README.ko.md">한국어</a> · <a href="./docs/i18n/README.es.md">Español</a> · <a href="./docs/i18n/README.fr.md">Français</a> · <a href="./docs/i18n/README.de.md">Deutsch</a></p>
 
 <p align="center">
   <a href="https://boulea7.github.io/swarmloom/studio/"><strong>在线试用 Studio</strong></a> ·
@@ -175,13 +175,14 @@ pnpm build
 
 ### CLI
 
-在仓库根目录把一个文件导出成视频：
+在仓库根目录把一个文件导出成视频。
 
 ```bash
+node apps/cli/dist/cli.js doctor
 node apps/cli/dist/cli.js render examples/svg/emblem.svg -o emblem.mp4
 ```
 
-需要 Chrome 或 Chromium；导出 MP4、WebM、GIF、WebP 还需要 FFmpeg 4+。运行 `node apps/cli/dist/cli.js doctor` 检查环境。npm 发布后可以直接用 `npx swarmloom`（计划中）。
+需要 Chrome 或 Chromium。导出 MP4、WebM、GIF、WebP 还需要 FFmpeg 4+。npm 发布后可以直接用 `npx swarmloom`（计划中）。打开仓库根目录的 `emblem.mp4`，检查光标能否逐步拼出徽标。
 
 录视频常用选项：`--opening 1.5` 先显示原内容，`--intro outline` 先描大轮廓，`--overlays minimal` 去掉尺寸角标和参考线，`--cue 8:live` 指定上线时刻，`--beat-sync all` 让敲击声踩拍。全部选项见 [CLI 文档](https://boulea7.github.io/swarmloom/docs/cli.html)。
 

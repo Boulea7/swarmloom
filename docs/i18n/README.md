@@ -6,14 +6,15 @@
 
 | 语言 | 文件 | 源提交 | 状态 |
 | --- | --- | --- | --- |
-| 简体中文 | [README.md](../../README.md) | `7b4f3ead4e220140473ba222bc299fabf57abfa2` | 源文档 |
-| English | [README.en.md](../../README.en.md) | `7b4f3ead4e220140473ba222bc299fabf57abfa2` | 已同步，待维护者复核 |
-| 繁體中文 | [README.zh-TW.md](./README.zh-TW.md) | `7b4f3ead4e220140473ba222bc299fabf57abfa2` | 完整翻译，待维护者复核 |
-| 日本語 | [README.ja.md](./README.ja.md) | `7b4f3ead4e220140473ba222bc299fabf57abfa2` | 完整翻译，待维护者复核 |
-| 한국어 | [README.ko.md](./README.ko.md) | `7b4f3ead4e220140473ba222bc299fabf57abfa2` | 完整翻译，待维护者复核 |
-| Español | [README.es.md](./README.es.md) | `7b4f3ead4e220140473ba222bc299fabf57abfa2` | 完整翻译，待维护者复核 |
-| Français | [README.fr.md](./README.fr.md) | `7b4f3ead4e220140473ba222bc299fabf57abfa2` | 完整翻译，待维护者复核 |
-| Deutsch | [README.de.md](./README.de.md) | `7b4f3ead4e220140473ba222bc299fabf57abfa2` | 完整翻译，待维护者复核 |
+| 简体中文 | [README.md](../../README.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 源文档 |
+| English | [README.en.md](../../README.en.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 已同步，待维护者复核 |
+| 繁體中文 | [README.zh-TW.md](./README.zh-TW.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 完整翻译，待维护者复核 |
+| 日本語 | [README.ja.md](./README.ja.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 完整翻译，待维护者复核 |
+| Русский | [README.ru.md](./README.ru.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 完整翻译，待维护者复核 |
+| 한국어 | [README.ko.md](./README.ko.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 完整翻译，待维护者复核 |
+| Español | [README.es.md](./README.es.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 完整翻译，待维护者复核 |
+| Français | [README.fr.md](./README.fr.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 完整翻译，待维护者复核 |
+| Deutsch | [README.de.md](./README.de.md) | `18e89b13f494d4f39f87dda8125f2316acb115a4` | 完整翻译，待维护者复核 |
 
 ## 同步约定
 
