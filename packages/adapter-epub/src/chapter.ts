@@ -314,6 +314,7 @@ export class BookRenderer {
     const holder = this.inert.createElement("div");
     for (const child of Array.from(body.childNodes)) holder.appendChild(this.inert.importNode(child, true));
     const clean = this.purify.sanitize(holder, { ...PURIFY_CONFIG, RETURN_DOM_FRAGMENT: true });
+    if (clean === null) throw new DocumentError(FORMAT, "malformed", `${path} could not be sanitised`);
     const content = this.inert.createElement("div");
     content.append(clean);
     this.rewrite(content, path);

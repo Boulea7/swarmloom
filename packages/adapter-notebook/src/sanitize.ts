@@ -177,7 +177,7 @@ function fixImages(root: ParentNode, doc: Document): void {
 export function sanitizeHtml(html: string, doc: Document): string {
   const win = doc.defaultView;
   const purifier = win ? purifierFor(win) : null;
-  let frag: DocumentFragment;
+  let frag: DocumentFragment | null;
   if (purifier) frag = purifier.sanitize(html, { ...CONFIG, RETURN_DOM_FRAGMENT: true });
   else {
     // <template> parsing is inert: no scripts run and no resources load.
@@ -185,6 +185,7 @@ export function sanitizeHtml(html: string, doc: Document): string {
     tpl.innerHTML = html;
     frag = tpl.content;
   }
+  if (frag === null) return "";
   enforce(frag, 0);
   const owner = frag.ownerDocument ?? doc;
   fixImages(frag, owner);
