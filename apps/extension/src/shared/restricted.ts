@@ -7,14 +7,7 @@ import type { Engine } from "./build-info";
 import type { FileAccessState } from "./capabilities";
 
 export type BlockReason =
-  | "browser-page"
-  | "store"
-  | "extension-page"
-  | "pdf"
-  | "view-source"
-  | "file-access"
-  | "file-unsupported"
-  | "blocked";
+  "browser-page" | "store" | "extension-page" | "pdf" | "view-source" | "file-access" | "file-unsupported" | "blocked";
 
 export const BLOCK_REASONS: readonly BlockReason[] = [
   "browser-page",

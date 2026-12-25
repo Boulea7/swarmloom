@@ -6,17 +6,7 @@ export type Locale = "zh" | "en";
 
 /** Formats shown in the strip. The id is also the clip file name (`media/clips/<id>.mp4`). */
 export type FormatId =
-  | "web"
-  | "html"
-  | "svg"
-  | "markdown"
-  | "word"
-  | "pdf"
-  | "slides"
-  | "sheets"
-  | "code"
-  | "image"
-  | "model";
+  "web" | "html" | "svg" | "markdown" | "word" | "pdf" | "slides" | "sheets" | "code" | "image" | "model";
 
 export type DeviceId = "laptop" | "tablet" | "phone" | "foldable" | "watch";
 

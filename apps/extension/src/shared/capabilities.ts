@@ -14,13 +14,7 @@ import { type ExtensionApi, menusApi } from "./api";
 import { BUILD_TARGET, type TargetId } from "./build-info";
 
 export type CapabilityName =
-  | "scripting"
-  | "capturePoster"
-  | "audio"
-  | "contextMenus"
-  | "sidePanel"
-  | "fileAccess"
-  | "viewportSegments";
+  "scripting" | "capturePoster" | "audio" | "contextMenus" | "sidePanel" | "fileAccess" | "viewportSegments";
 
 export type CapabilitySet = Readonly<Record<CapabilityName, boolean>>;
 

@@ -28,17 +28,7 @@ export interface NotebookPalette {
 }
 
 export type SyntaxGroup =
-  | "keyword"
-  | "builtin"
-  | "type"
-  | "number"
-  | "string"
-  | "comment"
-  | "meta"
-  | "title"
-  | "attr"
-  | "added"
-  | "removed";
+  "keyword" | "builtin" | "type" | "number" | "string" | "comment" | "meta" | "title" | "attr" | "added" | "removed";
 
 const LIGHT: NotebookPalette = {
   scheme: "light",
