@@ -315,7 +315,7 @@ export class BookRenderer {
     for (const child of Array.from(body.childNodes)) holder.appendChild(this.inert.importNode(child, true));
     const clean = this.purify.sanitize(holder, { ...PURIFY_CONFIG, RETURN_DOM_FRAGMENT: true });
     const content = this.inert.createElement("div");
-    content.append(clean);
+    if (clean) content.append(clean);
     this.rewrite(content, path);
     const text = (content.textContent ?? "").trim();
     const images = content.querySelectorAll("img,image");

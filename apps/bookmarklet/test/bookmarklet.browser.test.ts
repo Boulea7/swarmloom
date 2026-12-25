@@ -28,8 +28,7 @@ interface PageWindow extends Window {
 
 /** Message the fake Studio relays over the test channel (see fixtures/studio.html). */
 type StudioReport =
-  | { kind: "open"; search: string; hasOpener: boolean }
-  | { kind: "page"; origin: string; data: unknown };
+  { kind: "open"; search: string; hasOpener: boolean } | { kind: "page"; origin: string; data: unknown };
 
 const frames: HTMLIFrameElement[] = [];
 const channels: BroadcastChannel[] = [];

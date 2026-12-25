@@ -28,17 +28,7 @@ export type Reveal = "gx" | "gy" | "rise" | "fade" | "draw" | "type" | "pop";
 
 /** Colour role of a piece. `c<n>` uses cursor palette colour n. */
 export type Tone =
-  | "ink1"
-  | "ink2"
-  | "ink3"
-  | "line"
-  | "acc"
-  | "well"
-  | "sheet"
-  | "ide"
-  | "ide2"
-  | "idefg"
-  | `c${number}`;
+  "ink1" | "ink2" | "ink3" | "line" | "acc" | "well" | "sheet" | "ide" | "ide2" | "idefg" | `c${number}`;
 
 export interface Point {
   x: number;

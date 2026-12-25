@@ -178,7 +178,7 @@ export function sanitizeHtml(html: string, doc: Document): string {
   const win = doc.defaultView;
   const purifier = win ? purifierFor(win) : null;
   let frag: DocumentFragment;
-  if (purifier) frag = purifier.sanitize(html, { ...CONFIG, RETURN_DOM_FRAGMENT: true });
+  if (purifier) frag = purifier.sanitize(html, { ...CONFIG, RETURN_DOM_FRAGMENT: true }) ?? doc.createDocumentFragment();
   else {
     // <template> parsing is inert: no scripts run and no resources load.
     const tpl = doc.createElement("template");
