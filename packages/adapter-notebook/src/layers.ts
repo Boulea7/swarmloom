@@ -129,12 +129,18 @@ class Builder {
     };
   }
 
-  markdown(source: string): string {
+  markdown(source: string): string | null {
     const html = markdownToHtml(source, {
       highlight: (code, lang) => highlightCode(code, lang, this.pal),
       scheme: this.pal.scheme,
     });
-    return sanitizeHtml(html, this.doc);
+    const clean = sanitizeHtml(html, this.doc);
+    if (!clean.trim()) {
+      this.dropped++;
+      this.notes.push("Some Markdown content could not be drawn.");
+      return null;
+    }
+    return `<div class="slnb-md">${clean}</div>`;
   }
 
   /** Static `In [ ]:` / `Out [n]:` label in the gutter. */
@@ -167,7 +173,8 @@ class Builder {
   markdownCell(i: number, source: string, attachments: Record<string, ImageData>): void {
     if (!source.trim()) return;
     const resolved = resolveAttachments(source, attachments);
-    const html = `<div class="slnb-md">${this.markdown(resolved)}</div>`;
+    const html = this.markdown(resolved);
+    if (!html) return;
     const style: MeasureStyle = {
       css: { "box-sizing": "border-box", padding: "2px 0" },
       fontPx: MD_FONT_PX,
@@ -284,10 +291,14 @@ class Builder {
     };
     this.layers.push(run);
     this.usesRun = true;
-    this.y += cell.outputs.length > 0 ? 6 : 0;
-    cell.outputs.forEach((out, j) => {
-      this.output(i, j, out, run.id, cell.count);
-    });
+    if (cell.outputs.length > 0) {
+      const before = this.layers.length;
+      this.y += 6;
+      cell.outputs.forEach((out, j) => {
+        this.output(i, j, out, run.id, cell.count);
+      });
+      if (this.layers.length === before) this.y -= 6;
+    }
     this.y += CELL_GAP;
   }
 
@@ -436,7 +447,11 @@ class Builder {
         }
         break;
       case "markdown": {
-        const html = `<div class="slnb-md">${this.markdown(out.markdown)}</div>`;
+        const html = this.markdown(out.markdown);
+        if (!html) {
+          shown = false;
+          break;
+        }
         this.pushText(id, parent, html, htmlText(html, this.doc), htmlStyle, "output", meta, priority);
         break;
       }

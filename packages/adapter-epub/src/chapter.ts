@@ -302,19 +302,20 @@ export class BookRenderer {
   }
 
   /**
-   * Renders one content document: parse, collect style sheets, sanitise with DOMPurify, rewrite
+   * Renders one content document: parse, sanitise with DOMPurify, collect style sheets, rewrite
    * resources, trim to the budget.
    */
   chapter(path: string, budget: ContentBudget): Chapter {
     const doc = this.parse(path);
     const root = doc.documentElement;
-    this.stats.scripts += descendants(root, null, "script").length;
-    const sheetClasses = this.styles(doc, path);
     const body = descendants(root, null, "body")[0] ?? root;
     const holder = this.inert.createElement("div");
     for (const child of Array.from(body.childNodes)) holder.appendChild(this.inert.importNode(child, true));
     const clean = this.purify.sanitize(holder, { ...PURIFY_CONFIG, RETURN_DOM_FRAGMENT: true });
     if (clean === null) throw new DocumentError(FORMAT, "malformed", `${path} could not be sanitised`);
+    // Only accepted chapters may consume the book's shared image and font budgets.
+    this.stats.scripts += descendants(root, null, "script").length;
+    const sheetClasses = this.styles(doc, path);
     const content = this.inert.createElement("div");
     content.append(clean);
     this.rewrite(content, path);
